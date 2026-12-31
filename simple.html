@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Browse By URL</title>
+    <style>
+        body{
+            font-family:sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h1>Simple Browse By URL</h1>
+    <p>URLを直接入力してサイトにアクセスします。</p>
+    <p>アドレスバーがない方向けのウェブサイトです。</p>
+    <p><a href="index.html" style="color:#00f;">通常版はこちら</a></p>
+    <div>
+        <label>Address<input type="url" id="url"></label>
+        <button onclick="location.href=document.getElementById('url').value;">Go</button>
+    </div>
+</body>
+</html>

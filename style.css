@@ -1,0 +1,64 @@
+html,body{
+    font-family:sans-serif;
+    margin:0;
+    padding:0;
+}
+a{
+    color:#00f;
+}
+body{
+    padding:1rem;
+}
+form{
+    display:flex;
+    flex-wrap: wrap;
+    gap:3px;
+}
+#errmsg{
+    color:#f00;
+}
+#addressinput{
+    display:inline;
+    background:#fff;
+    border:1px ridge #000;
+    border-radius:3px;
+}
+#addressinput:focus-within{
+    outline: 5px auto -webkit-focus-ring-color;
+    outline: auto; 
+}
+#addressinput>*{
+    border:0;
+    outline:0;
+    background:transparent;
+}
+#df-bm,#bm{
+    display:flex;
+    flex-wrap: wrap;
+    gap:0.5rem;
+    padding:0.5rem;
+}
+#df-bm::before{
+    content:"デフォルトブックマーク";
+}
+#bm::before{
+    content:"ブックマーク";
+}
+#df-bm>a,#bm>a{
+    color:#000;
+    text-decoration: none;
+}
+#df-bm>a>div,#bm>a>div{
+    border:2px solid #ccc;
+    border-radius:8px;
+    display:flex;
+    align-items: center;
+    gap:0.5rem;
+}
+#df-bm img,#bm img{
+    width:1.5rem;
+    border-radius:6px;
+}
+#bm>a>div>a{
+    color:#000;
+}
