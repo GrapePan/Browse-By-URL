@@ -5,30 +5,48 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Browse By URL</title>
     <link rel="stylesheet" href="style.css">
+    <meta name="description" content="URLを直接入力してサイトにアクセスします。">
+    <meta property="og:title" content="Browse By URL">
+    <meta property="og:description" content="URLを直接入力してサイトにアクセスします。">
+    <meta property="twitter:title" content="Browse By URL">
+    <meta property="twitter:description" content="URLを直接入力してサイトにアクセスします。">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ja_JP">
 </head>
 <body>
-    <h1>Browse By URL</h1>
-    <p>URLを直接入力してサイトにアクセスします。</p>
-    <p>アドレスバーがない方向けのウェブサイトです。</p>
-    <p><a href="simple.html">古ブラウザ対応シンプル版はこちら</a></p>
-    <form>
-        <label for="url">Address
-            <div id="addressinput">
-                <select>
-                    <option value="http://">http://</option>
-                    <option value="https://" selected>https://</option>
-                </select>
-                <input type="text" id="url">
-            </div></label>
-        <button id="go">Go</button>
-        <button type="button" id="addbm">ブクマに追加</button>
-    </form>
-    <p id="errmsg"></p>
-    <div id="df-bm">
-    </div>
-    <div id="bm">
-    </div>
-    <button id="resetbm">ブクマリセット</button>
+    <header>
+        <h1>Browse By URL</h1>
+    </header>
+    <main>
+        <p>URLを直接入力してサイトにアクセスします。</p>
+        <p>アドレスバーがない方向けのウェブサイトです。</p>
+        <p><a href="simple.html">古ブラウザ対応シンプル版はこちら</a></p>
+        <form>
+            <label for="url">Address
+                <div id="addressinput">
+                    <select>
+                        <option value="http://">http://</option>
+                        <option value="https://" selected>https://</option>
+                    </select>
+                    <input type="text" id="url">
+                </div></label>
+            <button id="go">Go</button>
+            <button type="button" id="addbm">ブクマに追加</button>
+        </form>
+        <p id="errmsg"></p>
+        <div id="df-bm">
+        </div>
+        <div id="bm">
+        </div>
+        <button id="resetbm">ブクマリセット</button>
+        <hr>
+        <h2>Browse By URLの使い方</h2>
+        <p>このサイトを使うとアドレスバーがない環境でもURLを入力してサイトにアクセスすることができます。</p>
+        <p>JavaScriptが無効化されているとBrowse By URLの使用はできません。</p>
+    </main>
+    <footer>
+        <p>Created By <a href="https://github.com/GrapePan" target="_blank" rel="noopener noreferrer">GrapePan(ぶどうフライパン)</a></p>
+    </footer>
     <script src="main.js"></script>
 </body>
 </html>
